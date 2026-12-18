@@ -18,14 +18,13 @@
       <span class="badge">Android app</span>
     </div>
   </header>
-
   <main id="top" class="shell">
     <section class="hero" aria-labelledby="page-title">
       <div class="hero-copy">
         <p class="eyebrow">Privacy &amp; security</p>
-        <h1 id="page-title">Privacy Policy</h1>
-        <p class="intro">Shield AI Gallery is a local-first Android gallery. This policy explains what the app can access, how it processes your media, where information is stored, and what choices you have.</p>
-        <div class="meta"><strong>Last updated:</strong> November 29, 2026 <span aria-hidden="true">·</span> <strong>App:</strong> Shield AI Gallery</div>
+        <h1 id="page-title">Privacy Policy for Shield AI Gallery</h1>
+        <p class="meta"><strong>Effective date:</strong> <time datetime="2026-12-18">18 December 2026</time></p>
+        <p class="intro">Shield AI Gallery ("the App", "we", "our") is a photo and video gallery application for Android with on-device smart features such as AI-generated image detection, face grouping, duplicate photo cleaning, OCR text recognition, and a private vault. This Privacy Policy explains what information the App accesses, how it is used, and the choices you have. By using the App, you agree to this Privacy Policy.</p>
       </div>
       <div class="hero-visual" aria-hidden="true">
         <div class="hero-logo-frame">
@@ -33,111 +32,74 @@
         </div>
       </div>
     </section>
-
     <div class="layout">
       <aside class="toc" aria-label="Table of contents">
         <p class="toc-title">On this page</p>
-        <a href="#scope">Scope</a>
-        <a href="#access">Information and permissions</a>
-        <a href="#use">How information is used</a>
-        <a href="#storage">Local storage</a>
-        <a href="#vault">Private Vault</a>
-        <a href="#ai-ocr">AI analysis and OCR</a>
-        <a href="#sharing">Sharing and third parties</a>
-        <a href="#choices">Your choices and deletion</a>
-        <a href="#security">Security limits</a>
-        <a href="#changes">Changes and contact</a>
+        <a href="#information">1. Information We Do Not Collect</a>
+        <a href="#media">2. Photos, Videos, and Media Access</a>
+        <a href="#ai">3. On-Device Artificial Intelligence Features</a>
+        <a href="#vault">4. Private Vault and Hidden Photos</a>
+        <a href="#permissions">5. Permissions the App Uses</a>
+        <a href="#downloads">6. Optional Downloads</a>
+        <a href="#storage">7. Data Storage, Backup, and Deletion</a>
+        <a href="#sharing">8. Sharing Features</a>
+        <a href="#children">9. Children's Privacy</a>
+        <a href="#security">10. Security</a>
+        <a href="#changes">11. Changes to This Privacy Policy</a>
+        <a href="#contact">12. Contact Us</a>
       </aside>
-
       <article class="policy">
-        <section id="scope">
-          <h2>1. Scope</h2>
-          <p>This policy applies to the Shield AI Gallery Android application identified by package name <code>com.shieldgallery.ai</code>. It covers the app's handling of photos, videos, media metadata, local settings, Private Vault content, OCR resources, and security-analysis results.</p>
-          <p>The app does not require an account. This policy does not control Android, your device manufacturer, cloud backup providers, or any third-party app that you choose to use with the app.</p>
+        <section id="information">
+          <h2>1. Information We Do Not Collect</h2>
+          <p>We do not collect, store, sell, rent, or share your personal information. The App has no user accounts, no sign-up, and no login. We do not use advertising networks, analytics services, crash-reporting services, or tracking technologies of any kind. Your photos, videos, and personal files are never uploaded to our servers, because we do not operate any servers that receive your data.</p>
         </section>
-
-        <section id="access">
-          <h2>2. Information and permissions</h2>
-          <h3>Photos and videos</h3>
-          <p>The app requests access to photos and videos so it can display, organize, search, edit, analyze, share, move, restore, and delete media that you make available. Android permissions, scoped storage, and the system photo picker determine which items are visible.</p>
-          <h3>Media metadata</h3>
-          <p>The app may read local metadata such as file name, MIME type, dimensions, dates, folders, and media-provider identifiers. It uses this information for albums, search, sorting, duplicate checks, provenance signals, and gallery operations.</p>
-          <h3>Other permissions</h3>
-          <p>Notifications may be used for relevant app work. Wallpaper permission is used only when you choose the dynamic-wallpaper feature. Internet access is used only for user-requested downloads such as OCR language resources. The current app does not request contacts, location, microphone, or camera permissions.</p>
+        <section id="media">
+          <h2>2. Photos, Videos, and Media Access</h2>
+          <p>The App requests permission to access photos and videos on your device so that it can display your gallery, organize your media into albums and collections, and provide features such as search, duplicate detection, face grouping, OCR, and AI-generated image detection. All of this processing happens entirely on your device. Your media files remain on your device and are not transmitted to us or to any third party. You can revoke media permission at any time from your device settings, although the App's gallery features will then stop working.</p>
         </section>
-
-        <section id="use">
-          <h2>3. How information is used</h2>
-          <p>Shield AI Gallery uses information to provide the features you select: gallery browsing, albums, favorites, labels, search, photo and video viewing, editing, duplicate review, recycle-bin actions, wallpaper setup, Private Vault protection, OCR, and local security analysis.</p>
-          <p>The app does not sell your media or local app records. The current app has no user account, advertising SDK, or analytics account. It does not use your gallery to build a remote profile.</p>
+        <section id="ai">
+          <h2>3. On-Device Artificial Intelligence Features</h2>
+          <p>Features such as AI-generated image detection, face grouping, smart labels, duplicate detection, and the photo assistant run locally on your device using machine-learning models stored inside the App. Images analyzed by these features are not sent to any cloud service. Face grouping creates mathematical representations of faces found in your photos to group similar faces together; these representations are stored only on your device, are used only for grouping within the App, and are never used to identify you or any other person, and are never shared with anyone.</p>
         </section>
-
-        <section id="storage">
-          <h2>4. Local storage and retention</h2>
-          <p>Favorites, custom names, labels, categories, folder choices, OCR settings, analysis metadata, Vault settings, and other preferences are stored in app-local storage or the local database. They are not a remote account.</p>
-          <p>Media remains in Android's MediaStore or in the storage location selected through Android's storage APIs. Edited or copied media is written only after the relevant action is confirmed; the app does not intentionally overwrite the original during a copy or edit operation.</p>
-        </section>
-
         <section id="vault">
-          <h2>5. Private Vault</h2>
-          <p>When you place media in Private Vault, the app copies it into app-private storage and encrypts it with AES-GCM using a key protected by Android Keystore. A secret-code verifier is stored instead of the plain secret code. Vault previews are temporary and are cleared when the Vault closes.</p>
-          <p>Depending on your confirmation and Android version, the original public media may be removed, moved to Android's recycle/trash flow, or retained. If you uninstall the app, clear app data, lose the device, or forget the secret code, Vault recovery may not be possible.</p>
+          <h2>4. Private Vault and Hidden Photos</h2>
+          <p>Photos and files you move into the Private Vault are encrypted on your device using AES-256-GCM encryption with keys protected by the Android Keystore. Your vault PIN and biometric unlock settings are stored securely on your device only. We cannot access, recover, or reset your vault contents or your PIN. If you uninstall the App, clear the App's data, or lose your device without exporting your vault files first, your vault contents will be permanently lost. We recommend exporting and backing up important vault files before uninstalling the App or changing devices.</p>
         </section>
-
-        <section id="ai-ocr">
-          <h2>6. AI analysis, security checks, and OCR</h2>
-          <h3>On-device analysis</h3>
-          <p>AI image and video analysis, duplicate checks, provenance signals, and supported file-security checks run through local app components and background work. Results are stored locally for your gallery. They are estimates and are not legal, forensic, medical, identity, or authenticity guarantees.</p>
-          <h3>OCR resources</h3>
-          <p>OCR runs when you request text extraction. If the required Hindi or English language model is not installed, the app can download it after you choose the download action. Downloads use HTTPS, are stored in app-private storage, and are checked against the app's expected size and SHA-256 value. OCR text stays on the device unless you explicitly copy or share it.</p>
+        <section id="permissions">
+          <h2>5. Permissions the App Uses</h2>
+          <p>The App may request the following permissions, each used only for the stated purpose: media access (photos and videos) to display and organize your gallery; notifications permission to inform you about background scanning progress and completion; and internet access only for optional downloads you explicitly start inside the App, such as downloading an OCR language pack. The App does not use internet access to upload your photos, videos, or personal information.</p>
         </section>
-
+        <section id="downloads">
+          <h2>6. Optional Downloads</h2>
+          <p>Some optional features, such as OCR for additional languages, may download a language pack when you tap to install it. These downloads fetch data to your device; they do not send your photos or personal information anywhere. If a download is provided by a third-party service such as Google ML Kit, that service may receive standard technical information needed to deliver the download, such as your device model and IP address, under that provider's own privacy policy.</p>
+        </section>
+        <section id="storage">
+          <h2>7. Data Storage, Backup, and Deletion</h2>
+          <p>App data such as settings, scan results, face groups, labels, and vault files is stored in the App's private storage on your device. Private data, including vault contents and security settings, is excluded from cloud backup and device-to-device transfer, so it does not leave your device through backup services. You can delete App data at any time by clearing the App's storage in your device settings or by uninstalling the App. Deleting App data permanently removes vault contents and scan results stored by the App.</p>
+        </section>
         <section id="sharing">
-          <h2>7. Sharing, export, and third parties</h2>
-          <p>Media, OCR text, or edited copies leave the app only when you explicitly use Android sharing, export, backup, or another destination. The selected app or service may receive the content according to its own privacy policy. Shield AI Gallery cannot control what a recipient does after sharing.</p>
-          <p>The app uses Android platform APIs and bundled open-source libraries. Their operation may be governed by Android, the device manufacturer, or the relevant library license and policy.</p>
+          <h2>8. Sharing Features</h2>
+          <p>When you choose to share a photo, video, or report from inside the App, the App hands the file to the app you select, such as a messaging or email app. From that point, the receiving app's privacy policy applies. The App itself does not share your files with anyone unless you explicitly start a share action.</p>
         </section>
-
-        <section id="choices">
-          <h2>8. Your choices and deletion</h2>
-          <ul>
-            <li>Grant, deny, or revoke photo and video access in Android Settings.</li>
-            <li>Use Android's photo picker to limit the media available to the app.</li>
-            <li>Remove downloaded OCR language resources from the app's OCR settings.</li>
-            <li>Clear local labels, favorites, analysis records, preferences, or all app data through the app or Android Settings.</li>
-            <li>Delete or restore media through the app and Android's recycle/trash behavior where supported.</li>
-          </ul>
-          <p>Removing a local label, favorite, or analysis record does not necessarily delete the underlying photo or video. Retention and deletion behavior can vary by Android version and device manufacturer.</p>
-        </section>
-
-        <section id="security">
-          <h2>9. Security limitations</h2>
-          <p>Local processing, app-private storage, encryption, and Android Keystore improve privacy but cannot guarantee protection from a rooted or compromised device, malware, screenshots, screen recording, an unlocked device, compromised backups, or access to your Android account. Keep Android updated and use a strong device lock.</p>
-          <p>The app avoids placing private filenames, thumbnails, or secret codes in notifications and search suggestions. Android system logs, crash reports, backups, and diagnostics may still be governed by your device and account settings.</p>
-        </section>
-
         <section id="children">
-          <h2>10. Children's privacy</h2>
-          <p>Shield AI Gallery is a general gallery utility and is not intentionally designed to collect personal information from children. Parents or guardians should supervise permissions, sharing, backups, and Private Vault use on a child's device.</p>
+          <h2>9. Children's Privacy</h2>
+          <p>The App is not directed at children under the age of 13, and we do not knowingly collect personal information from children. Since the App collects no personal information from any user, no children's data is collected either.</p>
         </section>
-
+        <section id="security">
+          <h2>10. Security</h2>
+          <p>We use industry-standard protections available on Android, including app-private storage, Android Keystore-backed encryption for the Private Vault, and optional PIN and biometric locks for the gallery, vault, delete actions, and recycle bin. However, no method of electronic storage is completely secure, and the security of your device, PIN, and backups remains your responsibility.</p>
+        </section>
         <section id="changes">
-          <h2>11. Changes and contact</h2>
-          <p>This policy may be updated when the app's features or data practices change. The date at the top identifies the current version. For support, privacy questions, or deletion concerns, use the developer contact supplied with your app distribution or Google Play listing.</p>
-          <div class="help-card" aria-label="Help contact">
-            <div class="help-card-copy">
-              <span class="help-label">Help</span>
-              <span class="help-sub">Support contact number</span>
-              <span class="help-address">Address: District Narsinghpur, Madhya Pradesh (MP)</span>
-            </div>
-            <a class="help-phone" href="tel:+919165166954">9165166954</a>
-          </div>
-          <div class="notice"><strong>Important:</strong> Review the destination before sharing or deleting media. Once content is exported, backed up, or sent to another person or service, that recipient's rules apply.</div>
+          <h2>11. Changes to This Privacy Policy</h2>
+          <p>We may update this Privacy Policy from time to time, for example when App features change. The updated policy will be published on this page with a new effective date. We recommend reviewing this page periodically. Continued use of the App after changes are published means you accept the updated policy.</p>
+        </section>
+        <section id="contact">
+          <h2>12. Contact Us</h2>
+          <p>If you have any questions about this Privacy Policy or the App's privacy practices, you can contact us by email at: <a href="mailto:sooriyashpatel@gmail.com">sooriyashpatel@gmail.com</a>.</p>
         </section>
       </article>
     </div>
   </main>
-
   <footer class="site-footer">
     <div class="shell">
       <div class="footer-brand">
@@ -147,7 +109,7 @@
       <div class="footer-right">
         <span>Local-first Android gallery</span>
         <span aria-hidden="true">·</span>
-        <a href="tel:+919165166954">Help: 9165166954</a>
+        <a href="mailto:sooriyashpatel@gmail.com">sooriyashpatel@gmail.com</a>
       </div>
     </div>
   </footer>
